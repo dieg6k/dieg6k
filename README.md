@@ -1,77 +1,97 @@
 
+<!--
+  D//NETRUNNER
+  GitHub profile: dieg6k
+  Banner: assets/d.gif
+-->
+
 <div align="center">
 
-<img src="./assets/d.gif" width="720" alt="Cyberpunk Edgerunners" />
+<img src="./assets/D.gif" width="100%" alt="D — Cyberpunk Edgerunners" />
 
 <br/>
 
 # dieg6k
 
-**computer science student · cybersecurity enthusiast**
-
-`building things` · `breaking things` · `learning things`
+`COMPUTER SCIENCE STUDENT` · `CYBERSECURITY` · `NETWORKING`
 
 <br/>
 
-<a href="https://github.com/dieg6k">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white" />
-</a>
 <a href="https://www.linkedin.com/in/diegonaville/">
   <img src="https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/dieg6k">
+  <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-### 01 / about me
+### `01 / identity`
 
-Hey, I'm Diego. A Computer Science student from Brazil.
+Hey, I'm Diego — a Computer Science student from Brazil.
 
-Interested in cybersecurity, software development and understanding how technology works behind the scenes.
+Interested in the infrastructure behind technology, cybersecurity and the systems that connect everything.
 
-- Computer Science student at UNIBTA
-- Exploring Cybersecurity & Blue Team
-- Learning Python, Linux and networking
-- Interested in software engineering
-
-### 02 / technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,mysql,kotlin,firebase,html,css,vscode&theme=dark" />
-
-</div>
-
-### 03 / current focus
+Currently building my foundations in networking, Linux, programming and information security.
 
 ```bash
-$ cat current_focus.txt
+┌──[dieg6k@night-city]
+└─$ whoami
 
-cybersecurity       // learning
-linux & networking  // practicing
-python              // developing
-blue team           // exploring
-software engineering
+  computer_science_student
+  cybersecurity_enthusiast
+  aspiring_security_analyst
 ```
 
-### 04 / projects
+### `02 / technical stack`
 
 <div align="center">
 
-**SELECTED WORK**
+<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,mysql,kotlin,firebase,vscode&theme=dark" />
 
 </div>
 
-Projects and experiments built throughout my journey in Computer Science.
+### `03 / areas of interest`
 
-<!-- Add your repositories here -->
+```text
+[01] NETWORKING          / TCP-IP · NETWORK FUNDAMENTALS
+[02] CYBERSECURITY       / BLUE TEAM · INFORMATION SECURITY
+[03] LINUX               / COMMAND LINE · SYSTEM ADMINISTRATION
+[04] PROGRAMMING         / PYTHON · SOFTWARE DEVELOPMENT
+[05] DATABASES           / SQL · DATA MANAGEMENT
+```
 
-### 05 / github activity
+### `04 / learning protocol`
+
+```bash
+$ cat current_objectives.log
+
+[+] Strengthening networking fundamentals
+[+] Improving Linux administration skills
+[+] Developing Python projects
+[+] Exploring cybersecurity tools
+[+] Learning security monitoring fundamentals
+```
+
+### `05 / selected projects`
+
+A collection of projects, experiments and technical challenges.
+
+<!--
+Add your repositories here using this format:
+
+- [PROJECT NAME](REPOSITORY_URL) — Short project description.
+-->
+
+`// more projects coming soon`
+
+### `06 / system statistics`
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=dieg6k&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=dieg6k&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&hide_title=false" />
 
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dieg6k&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=999999" />
 
@@ -81,10 +101,11 @@ Projects and experiments built throughout my journey in Computer Science.
 
 <div align="center">
 
-<sub>somewhere between code and chaos.</sub>
+```text
+CONNECTION ESTABLISHED.
+KEEP LEARNING. KEEP BUILDING.
+```
 
-<br/><br/>
-
-`dieg6k` © 2026
+<sub>D//NETRUNNER · DIEG6K · 2026</sub>
 
 </div>
