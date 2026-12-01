@@ -1,111 +1,175 @@
 
-<!--
-  D//NETRUNNER
-  GitHub profile: dieg6k
-  Banner: assets/d.gif
--->
-
 <div align="center">
-
-<img src="./assets/D.gif" width="100%" alt="D — Cyberpunk Edgerunners" />
-
-<br/>
-
-# dieg6k
-
-`COMPUTER SCIENCE STUDENT` · `CYBERSECURITY` · `NETWORKING`
-
-<br/>
-
-<a href="https://www.linkedin.com/in/diegonaville/">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/dieg6k">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white" />
-</a>
-
+  <img src="./assets/d.gif" width="100%" alt="Cyberpunk visual banner" />
 </div>
+
+<h1 align="center">Diego</h1>
+
+<h3 align="center">Computer Science Student | Cybersecurity, Networking & Software Development</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/diegonaville/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/dieg6k">GitHub</a>
+</p>
 
 ---
 
-### `01 / identity`
+## About Me
 
-Hey, I'm Diego — a Computer Science student from Brazil.
+I'm a Computer Science student at UNIBTA, based in Brazil, interested in cybersecurity, networking, and software development.
 
-Interested in the infrastructure behind technology, cybersecurity and the systems that connect everything.
+I'm particularly interested in **Blue Team operations** and **Digital Forensics and Incident Response (DFIR)**, exploring how systems work, how threats are detected, and how security incidents can be investigated.
 
-Currently building my foundations in networking, Linux, programming and information security.
+I'm currently building my technical foundation through academic projects, personal studies, and hands-on experience with technology.
 
-```bash
-┌──[dieg6k@night-city]
-└─$ whoami
+My goal is to start and grow my career in technology, continuously learning and contributing to practical projects.
 
-  computer_science_student
-  cybersecurity_enthusiast
-  aspiring_security_analyst
-```
+## Areas of Interest
 
-### `02 / technical stack`
+- Cybersecurity
+- Blue Team & Defensive Security
+- Digital Forensics & Incident Response (DFIR)
+- Networking & Infrastructure
+- Software Development
 
-<div align="center">
+## Technologies & Tools
 
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,mysql,kotlin,firebase,vscode&theme=dark" />
+**Programming Languages**
+- Python
+- Kotlin
+- SQL
+- HTML & CSS
+- PHP
 
-</div>
+**Systems & Tools**
+- Linux
+- Git & GitHub
+- Firebase
+- ERP Systems
+- Microsoft Excel
 
-### `03 / areas of interest`
+**Other Knowledge**
+- Computer Networks
+- Cybersecurity Fundamentals
+- AI-assisted workflows (ChatGPT & Claude)
 
-```text
-[01] NETWORKING          / TCP-IP · NETWORK FUNDAMENTALS
-[02] CYBERSECURITY       / BLUE TEAM · INFORMATION SECURITY
-[03] LINUX               / COMMAND LINE · SYSTEM ADMINISTRATION
-[04] PROGRAMMING         / PYTHON · SOFTWARE DEVELOPMENT
-[05] DATABASES           / SQL · DATA MANAGEMENT
-```
+## Projects
 
-### `04 / learning protocol`
+### CUIDA
+Academic mobile application developed with Kotlin and Firebase.
 
-```bash
-$ cat current_objectives.log
+- Android application development
+- Firebase integration
+- Practical experience with mobile development
 
-[+] Strengthening networking fundamentals
-[+] Improving Linux administration skills
-[+] Developing Python projects
-[+] Exploring cybersecurity tools
-[+] Learning security monitoring fundamentals
-```
+### PlanixFinance
+Academic project focused on financial management and active learning.
 
-### `05 / selected projects`
+- Expense management
+- PHP development
+- Application of programming concepts to a practical solution
 
-A collection of projects, experiments and technical challenges.
+## Experience
 
-<!--
-Add your repositories here using this format:
+### Internship in E-commerce Operations
 
-- [PROJECT NAME](REPOSITORY_URL) — Short project description.
--->
+Hands-on experience in e-commerce operations and technology-related activities.
 
-`// more projects coming soon`
+- Product registration and listing management
+- Product pricing and information updates
+- Use of ERP and e-commerce management systems
+- AI-assisted generation of product descriptions, titles, and images
+- Computer maintenance and support, including hardware assembly, disassembly, and formatting
 
-### `06 / system statistics`
+## Courses & Certifications
 
-<div align="center">
+- OPSWAT — Cybersecurity Fundamentals Associate
+- OPSWAT — Introduction to CIP
+- Hackers do Bem — Module 1
+- Cisco — Cybersecurity & Networking coursework
+- Fundação Bradesco — Microsoft Excel
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=dieg6k&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&hide_title=false" />
+## Currently Learning
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dieg6k&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=999999" />
-
-</div>
+- Cybersecurity fundamentals
+- Blue Team concepts and defensive security
+- Digital Forensics and Incident Response
+- Linux and networking
+- Python programming
 
 ---
 
-<div align="center">
+<details>
+<summary><strong>Português</strong></summary>
 
-```text
-CONNECTION ESTABLISHED.
-KEEP LEARNING. KEEP BUILDING.
-```
+## Sobre mim
 
-<sub>D//NETRUNNER · DIEG6K · 2026</sub>
+Sou estudante de Ciência da Computação na UNIBTA, no Brasil, com interesse em segurança da informação, redes e desenvolvimento de software.
 
-</div>
+Tenho especial interesse em **Blue Team** e **Perícia Digital Forense**, estudando como sistemas funcionam, como ameaças são identificadas e como incidentes de segurança podem ser investigados.
+
+Atualmente, estou construindo minha base técnica por meio de estudos, projetos acadêmicos e experiências práticas com tecnologia.
+
+Meu objetivo é iniciar e desenvolver minha carreira na área de tecnologia, aprendendo continuamente e contribuindo com projetos práticos.
+
+## Áreas de interesse
+
+- Cibersegurança
+- Blue Team e Segurança Defensiva
+- Perícia Digital e Resposta a Incidentes
+- Redes e Infraestrutura
+- Desenvolvimento de Software
+
+## Tecnologias e ferramentas
+
+**Linguagens**
+- Python
+- Kotlin
+- SQL
+- HTML e CSS
+- PHP
+
+**Sistemas e ferramentas**
+- Linux
+- Git e GitHub
+- Firebase
+- Sistemas ERP
+- Microsoft Excel
+
+**Outros conhecimentos**
+- Redes de computadores
+- Fundamentos de cibersegurança
+- Fluxos de trabalho com IA (ChatGPT e Claude)
+
+## Projetos
+
+**CUIDA** — Aplicativo mobile acadêmico desenvolvido com Kotlin e Firebase.
+
+**PlanixFinance** — Projeto acadêmico voltado à gestão financeira e educação ativa, desenvolvido com PHP.
+
+## Experiência
+
+**Estágio em Operações de E-commerce**
+
+- Cadastro e gerenciamento de produtos
+- Atualização de preços e informações
+- Utilização de sistemas ERP e plataformas de e-commerce
+- Geração de conteúdo e imagens com auxílio de IA
+- Suporte e manutenção de computadores
+
+## Cursos e certificações
+
+- OPSWAT — Cybersecurity Fundamentals Associate
+- OPSWAT — Introduction to CIP
+- Hackers do Bem — Módulo 1
+- Cisco — Estudos em Cibersegurança e Redes
+- Fundação Bradesco — Microsoft Excel
+
+</details>
+
+---
+
+<p align="center">
+  <sub>Always learning, building and exploring.</sub>
+</p>
