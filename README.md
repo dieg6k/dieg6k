@@ -1,6 +1,6 @@
 &#x20;\<div align="center">
 
-\<img src="[SEU_GIF_AQUI](https://i.redd.it/mtc6u873e9ah1.gif)" width="100%" />
+\<img src="[GIF](https://i.redd.it/mtc6u873e9ah1.gif)" width="100%" />
 
 \<br/>
 
