@@ -62,21 +62,37 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">CUIDA</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/VitorRodrig15/App-Cuida-Controle-Unificado-Inteligente-de-Autocuidado">
+          CUIDA
+        </a>
+      </h3>
       <p align="center">
-        Academic Android application.
+        Academic Android application
         <br><br>
         <img src="https://img.shields.io/badge/KOTLIN-181818?style=flat-square&logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/FIREBASE-181818?style=flat-square&logo=firebase&logoColor=white" />
+        <br><br>
+        <a href="https://github.com/VitorRodrig15/App-Cuida-Controle-Unificado-Inteligente-de-Autocuidado">
+          VIEW REPOSITORY ↗
+        </a>
       </p>
     </td>
-    <td width="50%">
-      <h3 align="center">PlanixFinance</h3>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/VitorRodrig15/PlanixFinance_Gestao_pessoal">
+          PlanixFinance
+        </a>
+      </h3>
       <p align="center">
-        Academic financial management project.
+        Personal financial management project
         <br><br>
         <img src="https://img.shields.io/badge/PHP-181818?style=flat-square&logo=php&logoColor=white" />
+        <br><br>
+        <a href="https://github.com/VitorRodrig15/PlanixFinance_Gestao_pessoal">
+          VIEW REPOSITORY ↗
+        </a>
       </p>
     </td>
   </tr>
